@@ -1,4 +1,6 @@
-This privacy policy explains what happens to your data when you use **Vocalien** (package name `com.vocalien.app`), an Android app that changes voices in videos and sound recordings. It also serves as the information notice required by the EU and UK GDPR and by the Turkish data protection law (KVKK, Law No. 6698).
+This privacy policy explains what happens to your data when you use **Vocalien** (package name `com.vocalien.app`), an Android app that changes voices in videos and sound recordings. It is also the information notice required by Article 13 of the EU and UK GDPR and by Article 10 of the Turkish data protection law (KVKK, Law No. 6698).
+
+This page only informs you. It is not a contract, and you don't have to accept it. Where we need your consent, you are asked separately. The [terms of use](terms.html) are a separate text.
 
 ::: short
 - Your videos and sounds are processed on your phone. They are never uploaded, and we cannot see or hear them.
@@ -13,7 +15,7 @@ The developer and data controller of Vocalien is:
 
 {{contact}}
 
-Write to this address with any question or request about your privacy.
+Write to this address with any question or request about your privacy. No data protection officer has been appointed.
 
 ## Camera, microphone, videos and sounds
 
@@ -55,6 +57,8 @@ Vocalien Plus subscribers see no ads. More about how ads work in the app is on t
 - **Advertising ID:** you can reset or delete it in your phone's settings, usually under Privacy → Ads. This works everywhere.
 - **Google account:** you can turn off personalised ads at [myadcenter.google.com](https://myadcenter.google.com).
 
+Consent is voluntary. It is separate from this policy and from the terms of use, and you can withdraw it as easily as you gave it.
+
 If you refuse personalised ads, you can still use every feature of the app. You will then see ads that are not based on your interests, or fewer ads.
 
 ## Subscriptions and Google Play
@@ -78,26 +82,35 @@ When you tap Share, Vocalien hands the finished file to Instagram or to the app 
 
 You can withdraw camera and microphone access at any time in your phone's settings. You can then still work with files you pick.
 
-## Legal bases
+## Legal bases and how data is collected
 
-| Processing | GDPR | KVKK |
-|---|---|---|
-| Processing your clips on your phone, unlocked voices and the subscription | Contract, Art. 6(1)(b) | Art. 5(2)(c) |
-| Ads and measurement where consent is required | Consent, Art. 6(1)(a) | Explicit consent, Art. 5(1) |
-| Other ads, fraud prevention and keeping the app working | Legitimate interests, Art. 6(1)(f) | Art. 5(2)(f) |
-| Order information | Legal obligation, Art. 6(1)(c) | Art. 5(2)(ç) |
-| Emails you send us | Legitimate interests, Art. 6(1)(f) | Art. 5(2)(e) and (f) |
+| Processing | How the data is collected | GDPR | KVKK |
+|---|---|---|---|
+| Processing your clips on your phone, settings and unlocked voices | You record or pick a clip or choose a setting. The data stays on your phone. | Contract, Art. 6(1)(b) | Art. 5(2)(c) |
+| Checking your subscription | Automatically, from Google Play | Contract, Art. 6(1)(b) | Art. 5(2)(c) |
+| Ads and measurement where consent is required, including personalised ads | Automatically, by the AdMob software | Consent, Art. 6(1)(a) | Explicit consent, Art. 5(1) |
+| Other ads, fraud prevention and keeping the app working | Automatically, by the AdMob software and Google Play | Legitimate interests, Art. 6(1)(f) | Art. 5(2)(f) |
+| Order information | Automatically, from Google Play when you buy | Legal obligation, Art. 6(1)(c) | Art. 5(2)(ç) |
+| Emails you send us | You send them | Legitimate interests, Art. 6(1)(f) | Art. 5(2)(e) and (f) |
 
-You are not obliged to give any data. We make no automated decisions about you and build no profile of you.
+Our legitimate interests are keeping the app free through ads, preventing ad fraud, fixing faults, answering you and defending legal claims.
+
+You are not obliged by law to give any data. Without camera or microphone access you cannot record in the app, but you can still pick files. We make no automated decisions about you and build no profile of you.
+
+We do not process special categories of data, such as health or biometric data used to identify people.
 
 ## Who receives data
 
 We do not sell your data for money. Data goes only to:
 
-- **Google** (Google LLC, or Google Ireland Limited in Europe), for ads, app distribution and payments. Google acts as an independent controller.
-- **Public authorities**, if the law obliges us.
+- **Google** (Google LLC, or Google Ireland Limited in Europe), for ads, app distribution and payments. Google decides for itself how it handles this data under its own policies and is an independent controller.
+- **Public authorities and courts**, if the law obliges us, and only as far as it does.
 
-Google works worldwide, so data may be processed outside your country, including in the United States. Google describes the safeguards it uses, such as adequacy decisions and standard contractual clauses, in its [data transfer frameworks](https://policies.google.com/privacy/frameworks).
+## Data outside your country
+
+Google works worldwide, so ad and purchase data may be processed outside Türkiye and outside the EU, including in the United States. The AdMob software sends ad data from your phone directly to Google. Transfers are subject to Article 9 of the KVKK and Chapter V of the GDPR. Google describes the safeguards it uses, such as adequacy decisions and standard contractual clauses, in its [data transfer frameworks](https://policies.google.com/privacy/frameworks).
+
+Your recordings are not transferred anywhere unless you share them yourself.
 
 ## Keeping and deleting data
 
@@ -110,21 +123,43 @@ Because we have no account of you and no server, there is nothing of yours we co
 
 ## Security
 
-Recordings stay on your phone, in storage that other apps cannot read. Data sent to Google is encrypted in transit. No method is completely secure, so please also protect your phone with a screen lock and updates.
+Recordings stay on your phone, in storage that other apps cannot read. Data sent to Google is encrypted in transit. We collect as little as possible, so there is little that could be lost.
+
+No method is completely secure, so please also protect your phone with a screen lock and updates. If data we hold is affected by a breach, we inform the authorities and the people concerned as required by Article 12(5) of the KVKK and Articles 33 and 34 of the GDPR.
 
 ## Children
 
-Vocalien is not directed at children under 13, and we do not knowingly collect data from them. If you think a child has sent us personal data, write to us and we will delete it.
+Vocalien is not directed at children under 13, and we do not knowingly collect data from them. In some EU countries, consent to data processing is only valid from an older age, up to 16. Below that age, a parent or guardian has to consent.
+
+If you think a child has sent us personal data, write to us and we will delete it.
 
 ## Your rights
 
-Depending on where you live, you can ask for access to your data, correction, deletion, restriction or a copy of it, object to its processing, and withdraw consent at any time. Withdrawing consent does not affect what happened before.
+**Under Article 11 of the KVKK**, you can:
 
-- **Türkiye:** you have the rights listed in Article 11 of the KVKK. If you are not satisfied with our answer, you can complain to the Personal Data Protection Board.
-- **EU, EEA, UK and Switzerland:** you can complain to the data protection authority where you live.
-- **United States:** some state laws count passing on data for personalised ads as “sharing” or “selling”. You can opt out through Ad choices where offered, or by deleting your advertising ID. We will not treat you differently for using your rights.
+- learn whether your data is processed, and ask for information if it is,
+- learn the purpose and whether the data is used for that purpose,
+- know who receives the data in Türkiye or abroad,
+- have incomplete or wrong data corrected,
+- have data erased or destroyed under Article 7,
+- have corrections and erasure passed on to those who received the data,
+- object to a result against you that comes only from automated analysis,
+- claim compensation for damage caused by unlawful processing.
 
-Write to us at the address above. We answer free of charge within 30 days. For data that Google holds, you can also contact Google directly.
+**Under the GDPR** (EU, EEA and UK), you can ask for access (Art. 15), correction (Art. 16), erasure (Art. 17), restriction (Art. 18) and a portable copy of your data (Art. 20). You can **object at any time** to processing based on legitimate interests (Art. 21) and withdraw consent at any time (Art. 7(3)). Withdrawing consent does not affect what happened before.
+
+**In the United States**, some state laws give you the right to know, correct and delete your data. Some also count passing on data for personalised ads as “sharing” or “selling”. You can opt out through Ad choices where offered, or by deleting your advertising ID. We will not treat you differently for using your rights.
+
+## How to use your rights
+
+Write to the email address above and tell us which data and which right it is about. We may ask for details that show the data is yours, but no more than needed. We answer as soon as possible and within 30 days at the latest. Under the GDPR, this can be extended by two months for complex requests, and we would tell you so. Our answer is free of charge, apart from fees set by law for exceptional cases.
+
+For data that Google holds, you can also contact Google directly.
+
+You can complain at any time:
+
+- **Türkiye:** to the [Personal Data Protection Board](https://www.kvkk.gov.tr), within 30 days of our answer and no later than 60 days after your request.
+- **EU, EEA, UK and Switzerland:** to the data protection authority where you live, work or think the breach happened.
 
 ## This website
 
@@ -132,4 +167,4 @@ This site sets no cookies and uses no analytics or ads. It is hosted on GitHub P
 
 ## Changes
 
-If the app or the law changes, we update this page and the date at the top. We point out important changes in the app or on its Google Play page.
+If the app or the law changes, we update this page and the date at the top. We point out important changes in the app or on its Google Play page. Earlier versions can be seen in the [history of this site](https://github.com/hazalyesilkaya/vocalien-legal/commits/main).
