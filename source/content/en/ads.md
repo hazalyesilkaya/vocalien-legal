@@ -47,7 +47,9 @@ Use the same Google account on Google Play. The app then finds your subscription
 
 In the EU, EEA, UK and Switzerland, Google asks you for consent before the first ad. To change your answer, open the three-dot menu in the app and tap **Ad choices**.
 
-In Türkiye and other countries, no consent form is shown and ads can be personalised. To turn that off, use your Google account at [myadcenter.google.com](https://myadcenter.google.com). Everywhere, you can also reset or delete your advertising ID in your phone's settings, usually under Privacy → Ads.
+In Türkiye, the app asks in a small window whether ads may be personalised. You can change this answer under **Ad choices** too.
+
+In other countries, ads can be personalised without asking. To turn that off, use your Google account at [myadcenter.google.com](https://myadcenter.google.com). Everywhere, you can also reset or delete your advertising ID in your phone's settings, usually under Privacy → Ads.
 
 ## Something wrong with an ad?
 

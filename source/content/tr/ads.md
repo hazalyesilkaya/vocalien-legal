@@ -47,7 +47,9 @@ Google Play'de aynı Google hesabını kullan. Uygulama aboneliğini kendiliğin
 
 AB, AEA, Birleşik Krallık ve İsviçre'de Google ilk reklamdan önce onayını sorar. Yanıtını değiştirmek için uygulamadaki üç nokta menüsünü aç ve **Reklam tercihleri**'ne dokun.
 
-Türkiye'de ve diğer ülkelerde onay formu gösterilmez ve reklamlar kişiselleştirilebilir. Bunu Google hesabından, [myadcenter.google.com](https://myadcenter.google.com) adresinden kapatabilirsin. Reklam kimliğini her ülkede telefonunun ayarlarından, genellikle Gizlilik → Reklamlar bölümünden de sıfırlayabilir veya silebilirsin.
+Türkiye'de uygulama, reklamların kişiselleştirilmesine izin verip vermediğini küçük bir pencerede sorar. Bu yanıtı da **Reklam tercihleri**'nden değiştirebilirsin.
+
+Diğer ülkelerde reklamlar sorulmadan kişiselleştirilebilir. Bunu Google hesabından, [myadcenter.google.com](https://myadcenter.google.com) adresinden kapatabilirsin. Reklam kimliğini her ülkede telefonunun ayarlarından, genellikle Gizlilik → Reklamlar bölümünden de sıfırlayabilir veya silebilirsin.
 
 ## Reklamla ilgili bir sorun mu var?
 

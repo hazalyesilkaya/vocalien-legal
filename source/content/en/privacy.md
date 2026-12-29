@@ -54,13 +54,14 @@ Vocalien Plus subscribers see no ads. More about how ads work in the app is on t
 ## Your ad choices
 
 - **EU, EEA, UK and Switzerland:** Google's consent form asks you before ads are requested. You can change your answer at any time in the app: open the three-dot menu and tap **Ad choices**.
-- **Türkiye and other countries:** the app does not show a consent form. Google may personalise ads based on your interests. You can turn this off with the two settings below.
+- **Türkiye:** the app asks you in a small window whether ads may be personalised. Unless you allow it, the app requests only ads that are not based on your interests. You can change your answer at any time under **Ad choices** in the three-dot menu.
+- **Other countries:** the app may not ask you, and Google may personalise ads based on your interests. You can turn this off with the two settings below.
 - **Advertising ID:** you can reset or delete it in your phone's settings, usually under Privacy → Ads. This works in every country.
 - **Google account:** you can turn off personalised ads at [myadcenter.google.com](https://myadcenter.google.com).
 
 Where you are asked for consent, it is voluntary. It is separate from this policy and from the terms of use, and you can withdraw it as easily as you gave it.
 
-If you refuse or turn off personalised ads, you can still use every feature of the app. You will then see ads that are not based on your interests, or fewer ads. You can also object to the use of your data for ads by writing to us.
+If you refuse or turn off personalised ads, you can still use every feature of the app. You will then see ads that are not based on your interests, or fewer ads. Google still processes data such as your IP address and device identifiers to show and measure these ads and to prevent fraud. You can also object to the use of your data for ads by writing to us.
 
 ## Subscriptions and Google Play
 
@@ -90,7 +91,8 @@ You can withdraw camera and microphone access at any time in your phone's settin
 | Processing your clips on your phone, settings and unlocked voices | You record or pick a clip or choose a setting. The data stays on your phone. | Contract, Art. 6(1)(b) | Art. 5(2)(c) |
 | Checking your subscription | Automatically, from Google Play | Contract, Art. 6(1)(b) | Art. 5(2)(c) |
 | Ads and ad measurement in the EU, EEA, UK and Switzerland | Automatically, by the AdMob software, after you answer the consent form | Consent, Art. 6(1)(a). Without consent, only limited ads as far as the law allows. | Not applicable |
-| Ads and ad measurement in Türkiye and other countries | Automatically, by the AdMob software | Not applicable | Legitimate interests, Art. 5(2)(f) |
+| Personalised ads in Türkiye | Automatically, by the AdMob software, after you allow it | Not applicable | Explicit consent, Art. 5(1) |
+| Ads that are not personalised, and ad measurement, in Türkiye; ads in other countries | Automatically, by the AdMob software | Not applicable | Legitimate interests, Art. 5(2)(f) |
 | Fraud prevention and keeping the app working | Automatically, by the AdMob software and Google Play | Legitimate interests, Art. 6(1)(f) | Art. 5(2)(f) |
 | Order information | Automatically, from Google Play when you buy | Legal obligation, Art. 6(1)(c) | Art. 5(2)(ç) |
 | Emails you send us | You send them | Legitimate interests, Art. 6(1)(f) | Art. 5(2)(e) and (f) |

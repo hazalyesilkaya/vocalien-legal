@@ -54,13 +54,14 @@ Vocalien Plus aboneleri reklam görmez. Reklamların uygulamada nasıl çalışt
 ## Reklam tercihlerin
 
 - **AB, AEA, Birleşik Krallık ve İsviçre:** Reklam istenmeden önce Google'ın onay formu sana sorar. Yanıtını uygulamada istediğin zaman değiştirebilirsin: üç nokta menüsünü aç ve **Reklam tercihleri**'ne dokun.
-- **Türkiye ve diğer ülkeler:** Uygulama onay formu göstermez. Google, reklamları ilgi alanlarına göre kişiselleştirebilir. Bunu aşağıdaki iki ayarla kapatabilirsin.
+- **Türkiye:** Uygulama, reklamların kişiselleştirilmesine izin verip vermediğini küçük bir pencerede sorar. İzin vermediğin sürece yalnızca ilgi alanlarına dayanmayan reklamlar ister. Yanıtını istediğin zaman üç nokta menüsündeki **Reklam tercihleri**'nden değiştirebilirsin.
+- **Diğer ülkeler:** Uygulama sana sormayabilir ve Google, reklamları ilgi alanlarına göre kişiselleştirebilir. Bunu aşağıdaki iki ayarla kapatabilirsin.
 - **Reklam kimliği:** Telefonunun ayarlarından, genellikle Gizlilik → Reklamlar bölümünden sıfırlayabilir veya silebilirsin. Bu her ülkede geçerlidir.
 - **Google hesabı:** Kişiselleştirilmiş reklamları [myadcenter.google.com](https://myadcenter.google.com) adresinden kapatabilirsin.
 
 Rıza sorulan yerlerde rıza vermek isteğe bağlıdır. Rızan bu politikadan ve kullanım koşullarından ayrıdır, verdiğin kadar kolay geri alabilirsin.
 
-Kişiselleştirilmiş reklamları reddetsen veya kapatsan da uygulamanın bütün özelliklerini kullanabilirsin. Bu durumda ilgi alanlarına dayanmayan reklamlar veya daha az reklam görürsün. Verilerinin reklam için kullanılmasına bize yazarak da itiraz edebilirsin.
+Kişiselleştirilmiş reklamları reddetsen veya kapatsan da uygulamanın bütün özelliklerini kullanabilirsin. Bu durumda ilgi alanlarına dayanmayan reklamlar veya daha az reklam görürsün. Google, bu reklamları göstermek, ölçmek ve sahtekârlığı önlemek için IP adresin ve cihaz kimliklerin gibi verileri yine işler. Verilerinin reklam için kullanılmasına bize yazarak da itiraz edebilirsin.
 
 ## Abonelik ve Google Play
 
@@ -90,7 +91,8 @@ Kamera ve mikrofon iznini telefonunun ayarlarından istediğin zaman geri alabil
 | Kayıtlarının, ayarlarının ve açılan seslerin telefonunda işlenmesi | Sen kayıt yaptığında, dosya veya ayar seçtiğinde. Veri telefonunda kalır. | Sözleşme, md. 5/2-c | md. 6/1-b |
 | Aboneliğinin kontrol edilmesi | Otomatik olarak, Google Play'den | Sözleşme, md. 5/2-c | md. 6/1-b |
 | AB, AEA, Birleşik Krallık ve İsviçre'de reklam ve reklam ölçümü | Onay formunu yanıtladıktan sonra otomatik olarak, AdMob yazılımıyla | Uygulanmaz | Rıza, md. 6/1-a. Rıza yoksa yalnızca yasanın izin verdiği sınırlı reklamlar. |
-| Türkiye'de ve diğer ülkelerde reklam ve reklam ölçümü | Otomatik olarak, AdMob yazılımıyla | Meşru menfaat, md. 5/2-f | Uygulanmaz |
+| Türkiye'de kişiselleştirilmiş reklamlar | Sen izin verdikten sonra otomatik olarak, AdMob yazılımıyla | Açık rıza, md. 5/1 | Uygulanmaz |
+| Türkiye'de kişiselleştirilmemiş reklamlar ve reklam ölçümü, diğer ülkelerde reklamlar | Otomatik olarak, AdMob yazılımıyla | Meşru menfaat, md. 5/2-f | Uygulanmaz |
 | Sahtekârlığın önlenmesi ve uygulamanın düzgün çalışması | Otomatik olarak, AdMob yazılımı ve Google Play ile | Meşru menfaat, md. 5/2-f | md. 6/1-f |
 | Sipariş bilgileri | Satın aldığında otomatik olarak, Google Play'den | Hukuki yükümlülük, md. 5/2-ç | md. 6/1-c |
 | Bize gönderdiğin e-postalar | Sen gönderdiğinde | md. 5/2-e ve 5/2-f | md. 6/1-f |
