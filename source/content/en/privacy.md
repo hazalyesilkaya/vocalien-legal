@@ -54,7 +54,7 @@ Vocalien Plus subscribers see no ads. More about how ads work in the app is on t
 ## Your ad choices
 
 - **EU, EEA, UK and Switzerland:** Google's consent form asks you before ads are requested. You can change your answer at any time in the app: open the three-dot menu and tap **Ad choices**.
-- **Türkiye:** the app asks you in a small window whether ads may be personalised. Unless you allow it, the app requests only ads that are not based on your interests. You can change your answer at any time under **Ad choices** in the three-dot menu.
+- **Türkiye:** the app asks you in a small window whether ads may be personalised. Unless you allow it, the app requests only ads that are not based on your interests. You can change your answer at any time under **Ad choices** in the three-dot menu. To know whether to ask, the app looks on your phone at the country of the mobile network, the time zone or the SIM card. It does not use your location for this and does not send us anything.
 - **Other countries:** the app may not ask you, and Google may personalise ads based on your interests. You can turn this off with the two settings below.
 - **Advertising ID:** you can reset or delete it in your phone's settings, usually under Privacy → Ads. This works in every country.
 - **Google account:** you can turn off personalised ads at [myadcenter.google.com](https://myadcenter.google.com).

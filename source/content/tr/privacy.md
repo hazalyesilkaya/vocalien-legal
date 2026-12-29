@@ -54,7 +54,7 @@ Vocalien Plus aboneleri reklam görmez. Reklamların uygulamada nasıl çalışt
 ## Reklam tercihlerin
 
 - **AB, AEA, Birleşik Krallık ve İsviçre:** Reklam istenmeden önce Google'ın onay formu sana sorar. Yanıtını uygulamada istediğin zaman değiştirebilirsin: üç nokta menüsünü aç ve **Reklam tercihleri**'ne dokun.
-- **Türkiye:** Uygulama, reklamların kişiselleştirilmesine izin verip vermediğini küçük bir pencerede sorar. İzin vermediğin sürece yalnızca ilgi alanlarına dayanmayan reklamlar ister. Yanıtını istediğin zaman üç nokta menüsündeki **Reklam tercihleri**'nden değiştirebilirsin.
+- **Türkiye:** Uygulama, reklamların kişiselleştirilmesine izin verip vermediğini küçük bir pencerede sorar. İzin vermediğin sürece yalnızca ilgi alanlarına dayanmayan reklamlar ister. Yanıtını istediğin zaman üç nokta menüsündeki **Reklam tercihleri**'nden değiştirebilirsin. Uygulama, sorması gerekip gerekmediğini telefonundaki mobil ağın ülkesine, saat dilimine veya SIM karta bakarak anlar. Bunun için konumunu kullanmaz ve bize bir şey göndermez.
 - **Diğer ülkeler:** Uygulama sana sormayabilir ve Google, reklamları ilgi alanlarına göre kişiselleştirebilir. Bunu aşağıdaki iki ayarla kapatabilirsin.
 - **Reklam kimliği:** Telefonunun ayarlarından, genellikle Gizlilik → Reklamlar bölümünden sıfırlayabilir veya silebilirsin. Bu her ülkede geçerlidir.
 - **Google hesabı:** Kişiselleştirilmiş reklamları [myadcenter.google.com](https://myadcenter.google.com) adresinden kapatabilirsin.
