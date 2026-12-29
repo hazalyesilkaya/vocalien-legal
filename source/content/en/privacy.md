@@ -1,0 +1,135 @@
+This privacy policy explains what happens to your data when you use **Vocalien** (package name `com.vocalien.app`), an Android app that changes voices in videos and sound recordings. It also serves as the information notice required by the EU and UK GDPR and by the Turkish data protection law (KVKK, Law No. 6698).
+
+::: short
+- Your videos and sounds are processed on your phone. They are never uploaded, and we cannot see or hear them.
+- There is no account. We never ask for your name, email address or phone number.
+- The free version shows ads from Google AdMob. Google processes some device data for this, such as your advertising ID and IP address.
+- Google Play handles payments for Vocalien Plus. We never see your card details.
+:::
+
+## Who is responsible
+
+The developer and data controller of Vocalien is:
+
+{{contact}}
+
+Write to this address with any question or request about your privacy.
+
+## Camera, microphone, videos and sounds
+
+Vocalien uses the camera to show the camera picture and record video, and the microphone only while you record. You can also pick a video or sound yourself. The app sees only the files you pick, not the rest of your gallery.
+
+Everything you record or pick is processed on your phone. Vocalien has no server, and your recordings are not sent to us, to Google or to anyone else.
+
+To change a voice well, the app measures things like pitch and loudness and separates speech from music. This happens on the phone and only serves to change the sound. Vocalien does not identify people by their voice or face and does not create voiceprints.
+
+## What the app keeps on your phone
+
+| What | Why | How long |
+|---|---|---|
+| Working copies of the clip you are editing | To change the voice, play the result and share it | Cleaned up automatically when you open another clip or start the app again. The last two finished clips may stay a little longer, so the app you shared them with can finish reading them. |
+| Clips you save | Because you asked for it | They are in your gallery or music until you delete them |
+| Settings, such as the language you chose | To remember your choices | Until you clear the app's data or uninstall it |
+| Voices opened by watching an ad, and whether Vocalien Plus is active | To give you what you unlocked | Until you clear the app's data or uninstall it |
+
+This data stays in the app's private storage, is not included in Android backups and is not sent to us.
+
+## Ads and data processed by Google
+
+The free version shows ads from **Google AdMob**. The AdMob software in the app automatically collects this data and shares it with Google:
+
+| Data | Used for |
+|---|---|
+| IP address, from which an approximate location (such as country or city) can be estimated | Showing ads, measurement, fraud prevention |
+| Advertising ID, app set ID and similar device identifiers | Showing and, where allowed, personalising ads, limiting repetition, measurement, fraud prevention |
+| Interactions, such as opening the app, taps and video views in ads | Measurement, fraud prevention |
+| Diagnostics, such as crashes, start time and performance | Keeping ads and the app working |
+
+Your videos, sounds and files are never part of this. Google encrypts this data in transit and handles it under its own rules: see the [Google Privacy Policy](https://policies.google.com/privacy) and [how Google uses data from apps that use its services](https://policies.google.com/technologies/partner-sites).
+
+Vocalien Plus subscribers see no ads. More about how ads work in the app is on the page [Ads and Vocalien Plus](ads.html).
+
+## Your ad choices
+
+- **Consent:** where the law requires it, Google's consent form asks you before ads are requested. You can change your answer at any time in the app: open the three-dot menu and tap **Ad choices**. The entry appears where such a choice applies.
+- **Advertising ID:** you can reset or delete it in your phone's settings, usually under Privacy → Ads. This works everywhere.
+- **Google account:** you can turn off personalised ads at [myadcenter.google.com](https://myadcenter.google.com).
+
+If you refuse personalised ads, you can still use every feature of the app. You will then see ads that are not based on your interests, or fewer ads.
+
+## Subscriptions and Google Play
+
+If you subscribe to Vocalien Plus, Google Play takes the payment. The app receives the purchase details from Google Play on your phone to check whether your subscription is active. We never receive your card or bank details.
+
+In its developer console, Google Play shows us order information, such as the order number, product, date, price and country. We use it to handle refunds and to meet accounting and tax duties. Google Play may also show us statistics and crash reports that do not name you.
+
+## Sharing to other apps
+
+When you tap Share, Vocalien hands the finished file to Instagram or to the app you choose. From then on, that app's own privacy policy applies.
+
+## Permissions
+
+| Permission | Why |
+|---|---|
+| Camera | Camera picture and video recording in the app |
+| Microphone | Sound of your recordings |
+| Internet and network state | Ads and the subscription only |
+| Advertising ID | Used by Google AdMob for ads |
+
+You can withdraw camera and microphone access at any time in your phone's settings. You can then still work with files you pick.
+
+## Legal bases
+
+| Processing | GDPR | KVKK |
+|---|---|---|
+| Processing your clips on your phone, unlocked voices and the subscription | Contract, Art. 6(1)(b) | Art. 5(2)(c) |
+| Ads and measurement where consent is required | Consent, Art. 6(1)(a) | Explicit consent, Art. 5(1) |
+| Other ads, fraud prevention and keeping the app working | Legitimate interests, Art. 6(1)(f) | Art. 5(2)(f) |
+| Order information | Legal obligation, Art. 6(1)(c) | Art. 5(2)(ç) |
+| Emails you send us | Legitimate interests, Art. 6(1)(f) | Art. 5(2)(e) and (f) |
+
+You are not obliged to give any data. We make no automated decisions about you and build no profile of you.
+
+## Who receives data
+
+We do not sell your data for money. Data goes only to:
+
+- **Google** (Google LLC, or Google Ireland Limited in Europe), for ads, app distribution and payments. Google acts as an independent controller.
+- **Public authorities**, if the law obliges us.
+
+Google works worldwide, so data may be processed outside your country, including in the United States. Google describes the safeguards it uses, such as adequacy decisions and standard contractual clauses, in its [data transfer frameworks](https://policies.google.com/privacy/frameworks).
+
+## Keeping and deleting data
+
+- **On your phone:** clear the app's data in Android settings or uninstall Vocalien, and everything the app kept is gone. Delete clips you saved to your gallery or music there.
+- **Ad data at Google:** Google keeps it as described in [how Google retains data](https://policies.google.com/technologies/retention). Resetting or deleting your advertising ID stops future use of the old one.
+- **Order information:** kept as long as tax and accounting law requires.
+- **Emails you send us:** deleted no later than 3 years after your matter is closed, unless a legal dispute requires longer.
+
+Because we have no account of you and no server, there is nothing of yours we could look up or delete for you except emails and order information.
+
+## Security
+
+Recordings stay on your phone, in storage that other apps cannot read. Data sent to Google is encrypted in transit. No method is completely secure, so please also protect your phone with a screen lock and updates.
+
+## Children
+
+Vocalien is not directed at children under 13, and we do not knowingly collect data from them. If you think a child has sent us personal data, write to us and we will delete it.
+
+## Your rights
+
+Depending on where you live, you can ask for access to your data, correction, deletion, restriction or a copy of it, object to its processing, and withdraw consent at any time. Withdrawing consent does not affect what happened before.
+
+- **Türkiye:** you have the rights listed in Article 11 of the KVKK. If you are not satisfied with our answer, you can complain to the Personal Data Protection Board.
+- **EU, EEA, UK and Switzerland:** you can complain to the data protection authority where you live.
+- **United States:** some state laws count passing on data for personalised ads as “sharing” or “selling”. You can opt out through Ad choices where offered, or by deleting your advertising ID. We will not treat you differently for using your rights.
+
+Write to us at the address above. We answer free of charge within 30 days. For data that Google holds, you can also contact Google directly.
+
+## This website
+
+This site sets no cookies and uses no analytics or ads. It is hosted on GitHub Pages, and GitHub logs visitors' IP addresses for security. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+## Changes
+
+If the app or the law changes, we update this page and the date at the top. We point out important changes in the app or on its Google Play page.
