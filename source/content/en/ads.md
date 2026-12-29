@@ -27,8 +27,8 @@ After 6 voices, an ad is due. If you want to go on before your clip has finished
 
 With Plus, all voices are open and there are no ads.
 
-- **Monthly or yearly:** the app shows the price in your currency before you buy.
-- **Free trial:** if Google Play offers you one, the app shows its length before you start. The paid period begins when the trial ends, unless you cancel before then.
+- **Monthly or yearly:** the app shows the current price in your currency before you buy.
+- **Free trial:** if you have never had Vocalien Plus, you can try it free for 3 days. Google Play decides whether you qualify. The paid period begins when the trial ends, unless you cancel before then.
 - **Renewal:** the subscription renews automatically until you cancel it.
 
 ## How to cancel
@@ -45,7 +45,9 @@ Use the same Google account on Google Play. The app then finds your subscription
 
 ## Changing your ad choices
 
-Where the law gives you a choice, open the three-dot menu in the app and tap **Ad choices**. You can also reset or delete your advertising ID in your phone's settings, usually under Privacy → Ads.
+In the EU, EEA, UK and Switzerland, Google asks you for consent before the first ad. To change your answer, open the three-dot menu in the app and tap **Ad choices**.
+
+In Türkiye and other countries, no consent form is shown and ads can be personalised. To turn that off, use your Google account at [myadcenter.google.com](https://myadcenter.google.com). Everywhere, you can also reset or delete your advertising ID in your phone's settings, usually under Privacy → Ads.
 
 ## Something wrong with an ad?
 

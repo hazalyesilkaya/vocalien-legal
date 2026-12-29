@@ -27,8 +27,8 @@ Reklamı bitmeden kapatırsan ses açılmaz.
 
 Plus ile bütün sesler açıktır ve hiç reklam yoktur.
 
-- **Aylık veya yıllık:** Uygulama fiyatı, satın almadan önce kendi para biriminde gösterir.
-- **Ücretsiz deneme:** Google Play sana bir deneme sunuyorsa süresi başlamadan önce gösterilir. Deneme bitmeden iptal etmezsen ücretli dönem başlar.
+- **Aylık veya yıllık:** Uygulama güncel fiyatı, satın almadan önce kendi para biriminde gösterir.
+- **Ücretsiz deneme:** Daha önce hiç Vocalien Plus almadıysan 3 gün ücretsiz deneyebilirsin. Denemeyi alıp alamayacağına Google Play karar verir. Deneme bitmeden iptal etmezsen ücretli dönem başlar.
 - **Yenileme:** Abonelik, sen iptal edene kadar kendiliğinden yenilenir.
 
 ## Nasıl iptal edilir
@@ -45,7 +45,9 @@ Google Play'de aynı Google hesabını kullan. Uygulama aboneliğini kendiliğin
 
 ## Reklam tercihlerini değiştirmek
 
-Yasanın sana seçim hakkı verdiği yerlerde uygulamadaki üç nokta menüsünü aç ve **Reklam tercihleri**'ne dokun. Reklam kimliğini telefonunun ayarlarından, genellikle Gizlilik → Reklamlar bölümünden de sıfırlayabilir veya silebilirsin.
+AB, AEA, Birleşik Krallık ve İsviçre'de Google ilk reklamdan önce onayını sorar. Yanıtını değiştirmek için uygulamadaki üç nokta menüsünü aç ve **Reklam tercihleri**'ne dokun.
+
+Türkiye'de ve diğer ülkelerde onay formu gösterilmez ve reklamlar kişiselleştirilebilir. Bunu Google hesabından, [myadcenter.google.com](https://myadcenter.google.com) adresinden kapatabilirsin. Reklam kimliğini her ülkede telefonunun ayarlarından, genellikle Gizlilik → Reklamlar bölümünden de sıfırlayabilir veya silebilirsin.
 
 ## Reklamla ilgili bir sorun mu var?
 

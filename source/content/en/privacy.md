@@ -1,6 +1,6 @@
 This privacy policy explains what happens to your data when you use **Vocalien** (package name `com.vocalien.app`), an Android app that changes voices in videos and sound recordings. It is also the information notice required by Article 13 of the EU and UK GDPR and by Article 10 of the Turkish data protection law (KVKK, Law No. 6698).
 
-This page only informs you. It is not a contract, and you don't have to accept it. Where we need your consent, you are asked separately. The [terms of use](terms.html) are a separate text.
+This page only informs you. It is not a contract, and you don't have to accept it. Where consent to ads is asked for, that happens in a separate window. The [terms of use](terms.html) are a separate text.
 
 ::: short
 - Your videos and sounds are processed on your phone. They are never uploaded, and we cannot see or hear them.
@@ -43,7 +43,7 @@ The free version shows ads from **Google AdMob**. The AdMob software in the app 
 | Data | Used for |
 |---|---|
 | IP address, from which an approximate location (such as country or city) can be estimated | Showing ads, measurement, fraud prevention |
-| Advertising ID, app set ID and similar device identifiers | Showing and, where allowed, personalising ads, limiting repetition, measurement, fraud prevention |
+| Advertising ID, app set ID and similar device identifiers | Showing and personalising ads, limiting repetition, measurement, fraud prevention |
 | Interactions, such as opening the app, taps and video views in ads | Measurement, fraud prevention |
 | Diagnostics, such as crashes, start time and performance | Keeping ads and the app working |
 
@@ -53,13 +53,14 @@ Vocalien Plus subscribers see no ads. More about how ads work in the app is on t
 
 ## Your ad choices
 
-- **Consent:** where the law requires it, Google's consent form asks you before ads are requested. You can change your answer at any time in the app: open the three-dot menu and tap **Ad choices**. The entry appears where such a choice applies.
-- **Advertising ID:** you can reset or delete it in your phone's settings, usually under Privacy → Ads. This works everywhere.
+- **EU, EEA, UK and Switzerland:** Google's consent form asks you before ads are requested. You can change your answer at any time in the app: open the three-dot menu and tap **Ad choices**.
+- **Türkiye and other countries:** the app does not show a consent form. Google may personalise ads based on your interests. You can turn this off with the two settings below.
+- **Advertising ID:** you can reset or delete it in your phone's settings, usually under Privacy → Ads. This works in every country.
 - **Google account:** you can turn off personalised ads at [myadcenter.google.com](https://myadcenter.google.com).
 
-Consent is voluntary. It is separate from this policy and from the terms of use, and you can withdraw it as easily as you gave it.
+Where you are asked for consent, it is voluntary. It is separate from this policy and from the terms of use, and you can withdraw it as easily as you gave it.
 
-If you refuse personalised ads, you can still use every feature of the app. You will then see ads that are not based on your interests, or fewer ads.
+If you refuse or turn off personalised ads, you can still use every feature of the app. You will then see ads that are not based on your interests, or fewer ads. You can also object to the use of your data for ads by writing to us.
 
 ## Subscriptions and Google Play
 
@@ -88,8 +89,9 @@ You can withdraw camera and microphone access at any time in your phone's settin
 |---|---|---|---|
 | Processing your clips on your phone, settings and unlocked voices | You record or pick a clip or choose a setting. The data stays on your phone. | Contract, Art. 6(1)(b) | Art. 5(2)(c) |
 | Checking your subscription | Automatically, from Google Play | Contract, Art. 6(1)(b) | Art. 5(2)(c) |
-| Ads and measurement where consent is required, including personalised ads | Automatically, by the AdMob software | Consent, Art. 6(1)(a) | Explicit consent, Art. 5(1) |
-| Other ads, fraud prevention and keeping the app working | Automatically, by the AdMob software and Google Play | Legitimate interests, Art. 6(1)(f) | Art. 5(2)(f) |
+| Ads and ad measurement in the EU, EEA, UK and Switzerland | Automatically, by the AdMob software, after you answer the consent form | Consent, Art. 6(1)(a). Without consent, only limited ads as far as the law allows. | Not applicable |
+| Ads and ad measurement in Türkiye and other countries | Automatically, by the AdMob software | Not applicable | Legitimate interests, Art. 5(2)(f) |
+| Fraud prevention and keeping the app working | Automatically, by the AdMob software and Google Play | Legitimate interests, Art. 6(1)(f) | Art. 5(2)(f) |
 | Order information | Automatically, from Google Play when you buy | Legal obligation, Art. 6(1)(c) | Art. 5(2)(ç) |
 | Emails you send us | You send them | Legitimate interests, Art. 6(1)(f) | Art. 5(2)(e) and (f) |
 
@@ -148,7 +150,7 @@ If you think a child has sent us personal data, write to us and we will delete i
 
 **Under the GDPR** (EU, EEA and UK), you can ask for access (Art. 15), correction (Art. 16), erasure (Art. 17), restriction (Art. 18) and a portable copy of your data (Art. 20). You can **object at any time** to processing based on legitimate interests (Art. 21) and withdraw consent at any time (Art. 7(3)). Withdrawing consent does not affect what happened before.
 
-**In the United States**, some state laws give you the right to know, correct and delete your data. Some also count passing on data for personalised ads as “sharing” or “selling”. You can opt out through Ad choices where offered, or by deleting your advertising ID. We will not treat you differently for using your rights.
+**In the United States**, some state laws give you the right to know, correct and delete your data. Some also count passing on data for personalised ads as “sharing” or “selling”. You can opt out by deleting your advertising ID, or through **Ad choices** in the three-dot menu if the app offers it to you. We will not treat you differently for using your rights.
 
 ## How to use your rights
 

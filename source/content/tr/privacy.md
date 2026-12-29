@@ -1,6 +1,6 @@
 Bu gizlilik politikası, videolardaki ve ses kayıtlarındaki sesleri değiştiren Android uygulaması **Vocalien**'i (paket adı `com.vocalien.app`) kullandığında verilerine ne olduğunu açıklar. Aynı zamanda 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ile AB ve Birleşik Krallık GDPR'ının 13. maddesinin gerektirdiği aydınlatma metnidir.
 
-Bu sayfa yalnızca bilgi verir. Bir sözleşme değildir ve onu kabul etmen gerekmez. Rızan gereken yerlerde sana ayrıca sorulur. [Kullanım koşulları](terms.html) ayrı bir metindir.
+Bu sayfa yalnızca bilgi verir. Bir sözleşme değildir ve onu kabul etmen gerekmez. Reklamlar için rıza sorulan yerlerde bu, ayrı bir pencerede yapılır. [Kullanım koşulları](terms.html) ayrı bir metindir.
 
 ::: short
 - Videoların ve seslerin telefonunda işlenir. Hiçbir yere yüklenmez, biz onları göremeyiz ve duyamayız.
@@ -43,7 +43,7 @@ Bu veriler uygulamanın kendi alanında durur, Android yedeklerine girmez ve biz
 | Veri | Ne için |
 |---|---|
 | IP adresi (buradan ülke veya şehir gibi yaklaşık bir konum tahmin edilebilir) | Reklam göstermek, ölçüm, sahtekârlığı önlemek |
-| Reklam kimliği, uygulama grubu kimliği (app set ID) ve benzeri cihaz kimlikleri | Reklam göstermek ve izin verilen yerlerde kişiselleştirmek, aynı reklamın tekrarını sınırlamak, ölçüm, sahtekârlığı önlemek |
+| Reklam kimliği, uygulama grubu kimliği (app set ID) ve benzeri cihaz kimlikleri | Reklam göstermek ve kişiselleştirmek, aynı reklamın tekrarını sınırlamak, ölçüm, sahtekârlığı önlemek |
 | Uygulamayı açma, dokunma ve reklam videosu izleme gibi etkileşimler | Ölçüm, sahtekârlığı önlemek |
 | Çökme, açılış süresi ve performans gibi teşhis verileri | Reklamların ve uygulamanın düzgün çalışması |
 
@@ -53,13 +53,14 @@ Vocalien Plus aboneleri reklam görmez. Reklamların uygulamada nasıl çalışt
 
 ## Reklam tercihlerin
 
-- **Onay:** Yasanın gerektirdiği yerlerde, reklam istenmeden önce Google'ın onay formu sana sorar. Yanıtını uygulamada istediğin zaman değiştirebilirsin: üç nokta menüsünü aç ve **Reklam tercihleri**'ne dokun. Bu satır, böyle bir seçimin geçerli olduğu yerlerde görünür.
-- **Reklam kimliği:** Telefonunun ayarlarından, genellikle Gizlilik → Reklamlar bölümünden sıfırlayabilir veya silebilirsin. Bu her yerde geçerlidir.
+- **AB, AEA, Birleşik Krallık ve İsviçre:** Reklam istenmeden önce Google'ın onay formu sana sorar. Yanıtını uygulamada istediğin zaman değiştirebilirsin: üç nokta menüsünü aç ve **Reklam tercihleri**'ne dokun.
+- **Türkiye ve diğer ülkeler:** Uygulama onay formu göstermez. Google, reklamları ilgi alanlarına göre kişiselleştirebilir. Bunu aşağıdaki iki ayarla kapatabilirsin.
+- **Reklam kimliği:** Telefonunun ayarlarından, genellikle Gizlilik → Reklamlar bölümünden sıfırlayabilir veya silebilirsin. Bu her ülkede geçerlidir.
 - **Google hesabı:** Kişiselleştirilmiş reklamları [myadcenter.google.com](https://myadcenter.google.com) adresinden kapatabilirsin.
 
-Rıza vermek isteğe bağlıdır. Rızan bu politikadan ve kullanım koşullarından ayrıdır, verdiğin kadar kolay geri alabilirsin.
+Rıza sorulan yerlerde rıza vermek isteğe bağlıdır. Rızan bu politikadan ve kullanım koşullarından ayrıdır, verdiğin kadar kolay geri alabilirsin.
 
-Kişiselleştirilmiş reklamları reddetsen de uygulamanın bütün özelliklerini kullanabilirsin. Bu durumda ilgi alanlarına dayanmayan reklamlar veya daha az reklam görürsün.
+Kişiselleştirilmiş reklamları reddetsen veya kapatsan da uygulamanın bütün özelliklerini kullanabilirsin. Bu durumda ilgi alanlarına dayanmayan reklamlar veya daha az reklam görürsün. Verilerinin reklam için kullanılmasına bize yazarak da itiraz edebilirsin.
 
 ## Abonelik ve Google Play
 
@@ -88,8 +89,9 @@ Kamera ve mikrofon iznini telefonunun ayarlarından istediğin zaman geri alabil
 |---|---|---|---|
 | Kayıtlarının, ayarlarının ve açılan seslerin telefonunda işlenmesi | Sen kayıt yaptığında, dosya veya ayar seçtiğinde. Veri telefonunda kalır. | Sözleşme, md. 5/2-c | md. 6/1-b |
 | Aboneliğinin kontrol edilmesi | Otomatik olarak, Google Play'den | Sözleşme, md. 5/2-c | md. 6/1-b |
-| Kişiselleştirilmiş reklamlar dahil, rıza gereken reklam ve ölçüm | Otomatik olarak, AdMob yazılımıyla | Açık rıza, md. 5/1 | md. 6/1-a |
-| Diğer reklamlar, sahtekârlığın önlenmesi ve uygulamanın düzgün çalışması | Otomatik olarak, AdMob yazılımı ve Google Play ile | Meşru menfaat, md. 5/2-f | md. 6/1-f |
+| AB, AEA, Birleşik Krallık ve İsviçre'de reklam ve reklam ölçümü | Onay formunu yanıtladıktan sonra otomatik olarak, AdMob yazılımıyla | Uygulanmaz | Rıza, md. 6/1-a. Rıza yoksa yalnızca yasanın izin verdiği sınırlı reklamlar. |
+| Türkiye'de ve diğer ülkelerde reklam ve reklam ölçümü | Otomatik olarak, AdMob yazılımıyla | Meşru menfaat, md. 5/2-f | Uygulanmaz |
+| Sahtekârlığın önlenmesi ve uygulamanın düzgün çalışması | Otomatik olarak, AdMob yazılımı ve Google Play ile | Meşru menfaat, md. 5/2-f | md. 6/1-f |
 | Sipariş bilgileri | Satın aldığında otomatik olarak, Google Play'den | Hukuki yükümlülük, md. 5/2-ç | md. 6/1-c |
 | Bize gönderdiğin e-postalar | Sen gönderdiğinde | md. 5/2-e ve 5/2-f | md. 6/1-f |
 
@@ -148,7 +150,7 @@ Bir çocuğun bize kişisel veri gönderdiğini düşünüyorsan yaz, sileriz.
 
 **GDPR'a göre** (AB, AEA ve Birleşik Krallık) verilerine erişmeyi (md. 15), düzeltilmesini (md. 16), silinmesini (md. 17), işlenmesinin sınırlandırılmasını (md. 18) ve taşınabilir bir kopyasını (md. 20) isteyebilirsin. Meşru menfaate dayanan işlemeye **istediğin zaman itiraz edebilir** (md. 21) ve rızanı istediğin zaman geri alabilirsin (md. 7/3). Rızanı geri alman, o zamana kadar yapılanları etkilemez.
 
-**ABD'de** bazı eyalet yasaları verilerini öğrenme, düzeltme ve sildirme hakkı verir. Bazıları kişiselleştirilmiş reklam için veri aktarmayı da “paylaşım” veya “satış” sayar. Sunulduğu yerlerde Reklam tercihleri'nden veya reklam kimliğini silerek bunu reddedebilirsin. Haklarını kullandığın için sana farklı davranmayız.
+**ABD'de** bazı eyalet yasaları verilerini öğrenme, düzeltme ve sildirme hakkı verir. Bazıları kişiselleştirilmiş reklam için veri aktarmayı da “paylaşım” veya “satış” sayar. Reklam kimliğini silerek veya uygulama sana sunuyorsa üç nokta menüsündeki **Reklam tercihleri**'nden bunu reddedebilirsin. Haklarını kullandığın için sana farklı davranmayız.
 
 ## Haklarını nasıl kullanırsın
 
