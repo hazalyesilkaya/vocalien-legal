@@ -4,7 +4,7 @@ Vocalien is free because it shows ads. This page explains when ads appear, what 
 
 | Ad | When |
 |---|---|
-| Full-screen ad | Sometimes after you save a clip or come back from sharing one, and after you have tried 6 voices, once your clip has played to the end |
+| Full-screen ad | Sometimes after you save a clip or come back from sharing one, and after you have tried 10 voices, once your clip has played to the end |
 | Rewarded ad | Only when you choose to watch it, to use a crowned voice or to go on trying voices |
 | Small ad | On the screen that appears after saving |
 
@@ -12,7 +12,7 @@ There are never ads while you record, and no ad interrupts a clip that is playin
 
 ## Voices with a crown
 
-Most voices are free. Voices with a crown can also be tried and listened to for free. When you want to save or share a clip with one, you choose:
+Most voices are free. Voices with a crown can also be tried and listened to for free. With each of them, your first 3 saves or shares need no ad. After that, when you want to save or share a clip with one, you choose:
 
 - **Watch an ad.** The voice is then open for 2 hours.
 - **Subscribe to Vocalien Plus.** All voices are then open.
@@ -21,7 +21,7 @@ If you close the ad before the end, the voice does not open.
 
 ## Trying many voices
 
-After 6 voices, an ad is due. If you want to go on before your clip has finished playing, you can watch a short ad to try 6 more voices, or subscribe.
+After 10 voices, an ad is due. If you want to go on before your clip has finished playing, you can watch a short ad to try 10 more voices, or subscribe.
 
 ## Vocalien Plus
 

@@ -4,7 +4,7 @@ Vocalien, reklam gösterdiği için ücretsizdir. Bu sayfada reklamların ne zam
 
 | Reklam | Ne zaman |
 |---|---|
-| Tam ekran reklam | Bazen bir kaydı sakladıktan veya paylaşımdan döndükten sonra ve 6 ses denediğinde, videon sonuna kadar oynadıktan sonra |
+| Tam ekran reklam | Bazen bir kaydı sakladıktan veya paylaşımdan döndükten sonra ve 10 ses denediğinde, videon sonuna kadar oynadıktan sonra |
 | Ödüllü reklam | Yalnızca sen izlemeyi seçersen, taçlı bir sesi kullanmak veya ses denemeye devam etmek için |
 | Küçük reklam | Kaydettikten sonra açılan ekranda |
 
@@ -12,7 +12,7 @@ Kayıt yaparken hiç reklam çıkmaz ve hiçbir reklam oynayan videonu bölmez. 
 
 ## Taçlı sesler
 
-Seslerin çoğu ücretsizdir. Taçlı sesleri de ücretsiz deneyip dinleyebilirsin. Taçlı bir sesle kaydetmek veya paylaşmak istediğinde seçim senindir:
+Seslerin çoğu ücretsizdir. Taçlı sesleri de ücretsiz deneyip dinleyebilirsin. Her taçlı sesle ilk 3 kaydetme veya paylaşma reklamsızdır. Sonrasında taçlı bir sesle kaydetmek veya paylaşmak istediğinde seçim senindir:
 
 - **Reklam izle.** O ses 2 saat boyunca açılır.
 - **Vocalien Plus'a abone ol.** Bütün sesler açılır.
@@ -21,7 +21,7 @@ Reklamı bitmeden kapatırsan ses açılmaz.
 
 ## Çok sayıda ses denemek
 
-6 sesten sonra sıra bir reklama gelir. Videon bitmeden devam etmek istersen 6 ses daha denemek için kısa bir reklam izleyebilir veya abone olabilirsin.
+10 sesten sonra sıra bir reklama gelir. Videon bitmeden devam etmek istersen 10 ses daha denemek için kısa bir reklam izleyebilir veya abone olabilirsin.
 
 ## Vocalien Plus
 

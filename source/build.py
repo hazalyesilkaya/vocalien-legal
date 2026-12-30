@@ -11,7 +11,7 @@ ROOT = HERE.parent
 SITE = "https://hazalyesilkaya.github.io/vocalien-legal/"
 
 # Change the date whenever a text changes.
-DATE = {"en": "29 December 2026", "tr": "29 Aralık 2026"}
+DATE = {"en": "31 December 2026", "tr": "31 Aralık 2026"}
 NAME = "Hazal Yeşilkaya"
 EMAIL = "yesilkayahazal@gmail.com"
 PLACE = "Konak, İzmir, Türkiye"

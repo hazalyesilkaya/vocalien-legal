@@ -64,7 +64,7 @@ Kullanıcıların hazırladığı videoları ve sesleri barındırmayız, bu yü
 
 ## Reklamlar ve Vocalien Plus
 
-Uygulama ücretsizdir ve reklam gösterir. Bazı seslerde taç işareti vardır. Bunları ücretsiz deneyebilirsin. Taçlı bir sesle kaydetmek veya paylaşmak için ya bir reklam izlersin ya da **Vocalien Plus**'a abone olursun. Bunun bugün nasıl çalıştığı [Reklamlar ve Vocalien Plus](ads.html) sayfasında anlatılır.
+Uygulama ücretsizdir ve reklam gösterir. Bazı seslerde taç işareti vardır. Bunları ücretsiz deneyebilirsin. Her biriyle ilk birkaç kaydetme veya paylaşma reklamsızdır. Sonrasında taçlı bir sesle kaydetmek veya paylaşmak için ya bir reklam izlersin ya da **Vocalien Plus**'a abone olursun. Bunun bugün nasıl çalıştığı [Reklamlar ve Vocalien Plus](ads.html) sayfasında anlatılır.
 
 Abonelikler için:
 

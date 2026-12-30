@@ -64,7 +64,7 @@ We do not host clips made by users and cannot remove them. Please report those t
 
 ## Ads and Vocalien Plus
 
-The app is free and shows ads. Some voices are marked with a crown. You can try them for free. To save or share a clip with one, you either watch an ad or subscribe to **Vocalien Plus**. How this works today is described on the page [Ads and Vocalien Plus](ads.html).
+The app is free and shows ads. Some voices are marked with a crown. You can try them for free. The first few times you save or share with each are free of ads. After that, to save or share a clip with one, you either watch an ad or subscribe to **Vocalien Plus**. How this works today is described on the page [Ads and Vocalien Plus](ads.html).
 
 For subscriptions:
 
